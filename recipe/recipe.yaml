@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.11.26"
+  version: "3.11.27"
 
 package:
   name: isbnlib2
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/i/isbnlib2/isbnlib2-${{ version }}.tar.gz
-  sha256: 305e3b75a5ca249367c7d2b11d66776872719ff98e2baef4be4137bf84b6aed2
+  sha256: a7faf149123bcd2cf2ed00ee5e866e28aa32eba0ebb3b83441fa2d53d452f1b5
 
 build:
   number: 0
